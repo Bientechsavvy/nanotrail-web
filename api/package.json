@@ -1,0 +1,3 @@
+{"name":"nanotrail-api","private":true,"scripts":{"build":"tsc","start":"node dist/main.js"},
+"dependencies":{"@nestjs/common":"^10","@nestjs/core":"^10","@nestjs/platform-express":"^10","express-rate-limit":"^7","reflect-metadata":"^0.2","rxjs":"^7"},
+"devDependencies":{"typescript":"5.6.3","@types/node":"^22","@types/express":"^4"}}

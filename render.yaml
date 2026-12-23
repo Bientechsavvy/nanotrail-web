@@ -1,0 +1,5 @@
+services:
+  - {type: web, plan: free, name: nanotrail-intel, runtime: python, rootDir: intel, buildCommand: pip install -r requirements.txt, startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT",
+     envVars: [{key: INTERNAL_KEY, sync: false}, {key: URLHAUS_AUTH_KEY, sync: false}, {key: SAFE_BROWSING_KEY, sync: false}, {key: ETHERSCAN_API_KEY, sync: false}]}
+  - {type: web, plan: free, name: nanotrail-api, runtime: node, rootDir: api, buildCommand: npm install --include=dev && npm run build, startCommand: npm start,
+     envVars: [{key: INTERNAL_KEY, sync: false}, {key: INTEL_URL, sync: false}, {key: WEB_ORIGIN, sync: false}]}
